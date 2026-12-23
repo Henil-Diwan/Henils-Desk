@@ -1,0 +1,50 @@
+// Scene colors. Mirrors the CSS tokens in src/styles/tokens.css (spec §3).
+export const palette = {
+  accent: '#2774AE',
+  gold: '#FFD100',
+  bg: '#E9EEF5',
+  wallBack: '#F6F7FA',
+  wallSide: '#EDEFF4',
+  wallCap: '#FFFFFF',
+  baseboard: '#DDE2EA',
+  floor: '#E3CBA8',
+  floorSeam: '#D6BB95',
+  floorEdge: '#C9A982',
+  desk: '#C99A6B',
+  metal: '#2B3445',
+  windowFrame: '#FFFFFF',
+  glass: '#CFE3F5',
+  skyTop: '#9CC6EC',
+  skyBottom: '#E4F0FA',
+  nightSkyTop: '#0B1631',
+  nightSkyBottom: '#22386A',
+  // Objects
+  oakDark: '#A97B50',
+  paper: '#FBF9F4',
+  ink: '#1F2937',
+  bezel: '#1E2533',
+  silver: '#C9CFD8',
+  keyboard: '#3A4252',
+  cork: '#C8A07A',
+  plantLeaf: '#5E9C6E',
+  plantLeafDark: '#4A8559',
+  plantLeafLight: '#7DB389',
+  ceramic: '#F3F0EA',
+  soil: '#5B4636',
+  red: '#D9474A',
+  rug: '#D3DCE8',
+  rugBorder: '#E6ECF3',
+  belt: '#17191F',
+  terminalBg: '#0E1520',
+  skylineFar: '#BFD4EA',
+  skylineNear: '#A3BDD9',
+  palm: '#7F9DBD',
+  planeSilhouette: '#4F6585', // darker than the palms so the plane reads against them
+} as const
+
+export const lightColors = {
+  sky: '#FFFFFF',
+  ground: '#F1F0EE', // near-neutral bounce; an oak tint here turns the walls beige
+  fill: '#FFFAF4',
+  key: '#FFFFFF',
+} as const
